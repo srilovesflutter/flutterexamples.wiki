@@ -1,1 +1,1 @@
-Welcome to the flutterexamples wiki!
+Welcome to the flutter examples wiki!
